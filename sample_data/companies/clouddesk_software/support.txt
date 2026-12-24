@@ -1,0 +1,2 @@
+Customer support is available Monday to Friday from 10 AM to 6 PM IST by email and live chat. Enterprise customers get 24x7 phone support.
+Customer data is stored in Indian data centres and encrypted at rest. CloudDesk offers a public API with documentation, and integrations with email, WhatsApp and web chat. Setup of a helpdesk usually takes less than one day.

@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "frontdesk"
+dynamic = ["version"]
+description = "Multi-company AI front desk: per-company RAG agent, human handoff, lead finder."
+requires-python = ">=3.10"
+dependencies = [
+  "fastapi>=0.110", "uvicorn[standard]", "python-multipart",
+  "sqlalchemy>=2.0", "alembic", "psycopg[binary]>=3.1",
+  "pydantic-settings>=2", "pyyaml",
+  "argon2-cffi", "pyjwt", "cryptography",
+  "numpy", "requests", "httpx", "beautifulsoup4", "pypdf", "python-docx",
+  "apscheduler", "typer", "pyotp", "segno",
+]
+
+[project.optional-dependencies]
+ml = ["sentence-transformers"]          # better free search (large download)
+web = ["ddgs"]                          # live web lead search (off by default)
+dev = ["pytest", "ruff", "aiosmtpd"]
+pgtest = ["pgserver"]                   # optional: runs the tests on a real Postgres (not available on every Python version)
+
+[project.scripts]
+frontdesk = "frontdesk.cli:app"
+
+[tool.setuptools.dynamic]
+version = { attr = "frontdesk.__version__" }
+[tool.setuptools.packages.find]
+include = ["frontdesk*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning"]
+
+[tool.ruff]
+line-length = 130
+target-version = "py310"
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["B008", "E501"]

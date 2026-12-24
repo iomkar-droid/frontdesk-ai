@@ -1,0 +1,2 @@
+CloudDesk is a helpdesk software company based in Pune, India. CloudDesk provides cloud helpdesk software for customer support teams. Features include a ticketing system, an AI chatbot for customer support, a customer support analytics dashboard, email and chat integration, and a public API.
+CloudDesk helps online stores, banks, schools and software companies handle customer support tickets faster. Our helpdesk software supports multi-channel support and knowledge base articles.

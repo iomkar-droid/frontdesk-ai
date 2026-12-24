@@ -1,0 +1,771 @@
+[
+ {
+  "id": "DEN-000",
+  "name": "CareGroup Dental",
+  "website": "https://www.caregroupdental.example.com",
+  "industry": "Dental & Healthcare Clinics",
+  "city": "Chennai",
+  "country": "India",
+  "size": "medium",
+  "description": "CareGroup Dental is a dental clinic offering general dentistry, braces and teeth cleaning in Chennai. It does not yet offer online booking. It does not yet offer emergency dental care. It does not yet offer appointment reminders. It currently provides braces, teeth cleaning.",
+  "has": [
+   "braces",
+   "teeth cleaning"
+  ],
+  "lacks": [
+   "online booking",
+   "emergency dental care",
+   "appointment reminders"
+  ]
+ },
+ {
+  "id": "DEN-001",
+  "name": "PearlPoint Dental",
+  "website": "https://www.pearlpointdental.example.com",
+  "industry": "Dental & Healthcare Clinics",
+  "city": "Belagavi",
+  "country": "India",
+  "size": "medium",
+  "description": "PearlPoint Dental is a dental clinic offering general dentistry, braces and teeth cleaning in Belagavi. It does not yet offer online booking. It currently provides braces, teeth cleaning.",
+  "has": [
+   "braces",
+   "teeth cleaning"
+  ],
+  "lacks": [
+   "online booking"
+  ]
+ },
+ {
+  "id": "DEN-002",
+  "name": "SmilePoint Dental",
+  "website": "https://www.smilepointdental.example.com",
+  "industry": "Dental & Healthcare Clinics",
+  "city": "Delhi",
+  "country": "India",
+  "size": "medium",
+  "description": "SmilePoint Dental is a dental clinic offering general dentistry, braces and teeth cleaning in Delhi. It does not yet offer emergency dental care. It currently provides braces, teeth cleaning.",
+  "has": [
+   "braces",
+   "teeth cleaning"
+  ],
+  "lacks": [
+   "emergency dental care"
+  ]
+ },
+ {
+  "id": "DEN-003",
+  "name": "PearlWorks Dental",
+  "website": "https://www.pearlworksdental.example.com",
+  "industry": "Dental & Healthcare Clinics",
+  "city": "Belagavi",
+  "country": "India",
+  "size": "large",
+  "description": "PearlWorks Dental is a dental clinic offering general dentistry, braces and teeth cleaning in Belagavi. It does not yet offer emergency dental care. It currently provides braces, teeth cleaning.",
+  "has": [
+   "braces",
+   "teeth cleaning"
+  ],
+  "lacks": [
+   "emergency dental care"
+  ]
+ },
+ {
+  "id": "DEN-004",
+  "name": "PearlPlus Dental",
+  "website": "https://www.pearlplusdental.example.com",
+  "industry": "Dental & Healthcare Clinics",
+  "city": "Belagavi",
+  "country": "India",
+  "size": "small",
+  "description": "PearlPlus Dental is a dental clinic offering general dentistry, braces and teeth cleaning in Belagavi. It currently provides braces, teeth cleaning.",
+  "has": [
+   "braces",
+   "teeth cleaning"
+  ],
+  "lacks": [
+   "online booking",
+   "emergency dental care"
+  ]
+ },
+ {
+  "id": "SOF-005",
+  "name": "ByteGroup Softwa",
+  "website": "https://www.bytegroupsoftwa.example.com",
+  "industry": "Software & SaaS",
+  "city": "Mumbai",
+  "country": "India",
+  "size": "large",
+  "description": "ByteGroup Softwa is a software company selling business applications and helpdesk software to customers in Mumbai. It does not yet offer ai chatbot. It currently provides ticketing system, public api.",
+  "has": [
+   "ticketing system",
+   "public api"
+  ],
+  "lacks": [
+   "ai chatbot"
+  ]
+ },
+ {
+  "id": "SOF-006",
+  "name": "LogicCo Softwa",
+  "website": "https://www.logiccosoftwa.example.com",
+  "industry": "Software & SaaS",
+  "city": "Hubballi",
+  "country": "India",
+  "size": "large",
+  "description": "LogicCo Softwa is a software company selling business applications and helpdesk software to customers in Hubballi. It does not yet offer ai chatbot. It currently provides ticketing system, public api.",
+  "has": [
+   "ticketing system",
+   "public api"
+  ],
+  "lacks": [
+   "ai chatbot"
+  ]
+ },
+ {
+  "id": "SOF-007",
+  "name": "ByteWorks Softwa",
+  "website": "https://www.byteworkssoftwa.example.com",
+  "industry": "Software & SaaS",
+  "city": "Bengaluru",
+  "country": "India",
+  "size": "large",
+  "description": "ByteWorks Softwa is a software company selling business applications and helpdesk software to customers in Bengaluru. It does not yet offer ai chatbot. It currently provides ticketing system, public api.",
+  "has": [
+   "ticketing system",
+   "public api"
+  ],
+  "lacks": [
+   "ai chatbot"
+  ]
+ },
+ {
+  "id": "SOF-008",
+  "name": "NimbusCo Softwa",
+  "website": "https://www.nimbuscosoftwa.example.com",
+  "industry": "Software & SaaS",
+  "city": "Bengaluru",
+  "country": "India",
+  "size": "large",
+  "description": "NimbusCo Softwa is a software company selling business applications and helpdesk software to customers in Bengaluru. It does not yet offer analytics dashboard. It does not yet offer ai chatbot. It currently provides ticketing system, public api.",
+  "has": [
+   "ticketing system",
+   "public api"
+  ],
+  "lacks": [
+   "analytics dashboard",
+   "ai chatbot"
+  ]
+ },
+ {
+  "id": "SOF-009",
+  "name": "ByteHub Softwa",
+  "website": "https://www.bytehubsoftwa.example.com",
+  "industry": "Software & SaaS",
+  "city": "Austin",
+  "country": "USA",
+  "size": "large",
+  "description": "ByteHub Softwa is a software company selling business applications and helpdesk software to customers in Austin. It currently provides ticketing system, public api.",
+  "has": [
+   "ticketing system",
+   "public api"
+  ],
+  "lacks": [
+   "ai chatbot"
+  ]
+ },
+ {
+  "id": "LOG-010",
+  "name": "SwiftPlus Logist",
+  "website": "https://www.swiftpluslogist.example.com",
+  "industry": "Logistics & Freight",
+  "city": "Bengaluru",
+  "country": "India",
+  "size": "medium",
+  "description": "SwiftPlus Logist is a road freight and logistics company with a regional truck fleet in Bengaluru. It does not yet offer customer portal. It does not yet offer cold chain transport. It currently provides road freight, warehousing.",
+  "has": [
+   "road freight",
+   "warehousing"
+  ],
+  "lacks": [
+   "customer portal",
+   "cold chain transport"
+  ]
+ },
+ {
+  "id": "LOG-011",
+  "name": "CargoPlus Logist",
+  "website": "https://www.cargopluslogist.example.com",
+  "industry": "Logistics & Freight",
+  "city": "Austin",
+  "country": "USA",
+  "size": "large",
+  "description": "CargoPlus Logist is a road freight and logistics company with a regional truck fleet in Austin. It does not yet offer real-time tracking. It currently provides road freight, warehousing.",
+  "has": [
+   "road freight",
+   "warehousing"
+  ],
+  "lacks": [
+   "real-time tracking"
+  ]
+ },
+ {
+  "id": "LOG-012",
+  "name": "RoadHub Logist",
+  "website": "https://www.roadhublogist.example.com",
+  "industry": "Logistics & Freight",
+  "city": "Delhi",
+  "country": "India",
+  "size": "medium",
+  "description": "RoadHub Logist is a road freight and logistics company with a regional truck fleet in Delhi. It does not yet offer cold chain transport. It currently provides road freight, warehousing.",
+  "has": [
+   "road freight",
+   "warehousing"
+  ],
+  "lacks": [
+   "cold chain transport"
+  ]
+ },
+ {
+  "id": "LOG-013",
+  "name": "SwiftPlus Logist",
+  "website": "https://www.swiftpluslogist.example.com",
+  "industry": "Logistics & Freight",
+  "city": "Belagavi",
+  "country": "India",
+  "size": "large",
+  "description": "SwiftPlus Logist is a road freight and logistics company with a regional truck fleet in Belagavi. It does not yet offer cold chain transport. It does not yet offer customer portal. It does not yet offer real-time tracking. It currently provides road freight, warehousing.",
+  "has": [
+   "road freight",
+   "warehousing"
+  ],
+  "lacks": [
+   "cold chain transport",
+   "customer portal",
+   "real-time tracking"
+  ]
+ },
+ {
+  "id": "LOG-014",
+  "name": "MoveGroup Logist",
+  "website": "https://www.movegrouplogist.example.com",
+  "industry": "Logistics & Freight",
+  "city": "Austin",
+  "country": "USA",
+  "size": "medium",
+  "description": "MoveGroup Logist is a road freight and logistics company with a regional truck fleet in Austin. It currently provides road freight, warehousing.",
+  "has": [
+   "road freight",
+   "warehousing"
+  ],
+  "lacks": [
+   "real-time tracking"
+  ]
+ },
+ {
+  "id": "RET-015",
+  "name": "BazaarWorks Retail",
+  "website": "https://www.bazaarworksretail.example.com",
+  "industry": "Retail & E-commerce",
+  "city": "Austin",
+  "country": "USA",
+  "size": "medium",
+  "description": "BazaarWorks Retail is an online and offline retailer selling consumer products and handling customer support tickets in Austin. It does not yet offer last-mile delivery. It does not yet offer ai chatbot. It does not yet offer helpdesk software. It currently provides online store.",
+  "has": [
+   "online store"
+  ],
+  "lacks": [
+   "last-mile delivery",
+   "ai chatbot",
+   "helpdesk software"
+  ]
+ },
+ {
+  "id": "RET-016",
+  "name": "ShopWorks Retail",
+  "website": "https://www.shopworksretail.example.com",
+  "industry": "Retail & E-commerce",
+  "city": "Delhi",
+  "country": "India",
+  "size": "large",
+  "description": "ShopWorks Retail is an online and offline retailer selling consumer products and handling customer support tickets in Delhi. It does not yet offer ai chatbot. It does not yet offer helpdesk software. It currently provides online store.",
+  "has": [
+   "online store"
+  ],
+  "lacks": [
+   "ai chatbot",
+   "helpdesk software"
+  ]
+ },
+ {
+  "id": "RET-017",
+  "name": "MartWorks Retail",
+  "website": "https://www.martworksretail.example.com",
+  "industry": "Retail & E-commerce",
+  "city": "Pune",
+  "country": "India",
+  "size": "small",
+  "description": "MartWorks Retail is an online and offline retailer selling consumer products and handling customer support tickets in Pune. It does not yet offer ai chatbot. It currently provides online store.",
+  "has": [
+   "online store"
+  ],
+  "lacks": [
+   "ai chatbot"
+  ]
+ },
+ {
+  "id": "RET-018",
+  "name": "MartGroup Retail",
+  "website": "https://www.martgroupretail.example.com",
+  "industry": "Retail & E-commerce",
+  "city": "Bengaluru",
+  "country": "India",
+  "size": "medium",
+  "description": "MartGroup Retail is an online and offline retailer selling consumer products and handling customer support tickets in Bengaluru. It does not yet offer helpdesk software. It does not yet offer last-mile delivery. It currently provides online store.",
+  "has": [
+   "online store"
+  ],
+  "lacks": [
+   "helpdesk software",
+   "last-mile delivery"
+  ]
+ },
+ {
+  "id": "RET-019",
+  "name": "BasketHub Retail",
+  "website": "https://www.baskethubretail.example.com",
+  "industry": "Retail & E-commerce",
+  "city": "Delhi",
+  "country": "India",
+  "size": "large",
+  "description": "BasketHub Retail is an online and offline retailer selling consumer products and handling customer support tickets in Delhi. It currently provides online store.",
+  "has": [
+   "online store"
+  ],
+  "lacks": [
+   "ai chatbot"
+  ]
+ },
+ {
+  "id": "RES-020",
+  "name": "FeastHub Restau",
+  "website": "https://www.feasthubrestau.example.com",
+  "industry": "Restaurants & Food Service",
+  "city": "Hubballi",
+  "country": "India",
+  "size": "small",
+  "description": "FeastHub Restau is a restaurant group serving fresh food and sourcing frozen and dairy ingredients in Hubballi. It does not yet offer online ordering. It does not yet offer cold chain transport. It does not yet offer customer support. It currently provides dine-in.",
+  "has": [
+   "dine-in"
+  ],
+  "lacks": [
+   "online ordering",
+   "cold chain transport",
+   "customer support"
+  ]
+ },
+ {
+  "id": "RES-021",
+  "name": "TandoorPoint Restau",
+  "website": "https://www.tandoorpointrestau.example.com",
+  "industry": "Restaurants & Food Service",
+  "city": "Mumbai",
+  "country": "India",
+  "size": "large",
+  "description": "TandoorPoint Restau is a restaurant group serving fresh food and sourcing frozen and dairy ingredients in Mumbai. It does not yet offer cold chain transport. It does not yet offer customer support. It does not yet offer online ordering. It currently provides dine-in.",
+  "has": [
+   "dine-in"
+  ],
+  "lacks": [
+   "cold chain transport",
+   "customer support",
+   "online ordering"
+  ]
+ },
+ {
+  "id": "RES-022",
+  "name": "FreshHub Restau",
+  "website": "https://www.freshhubrestau.example.com",
+  "industry": "Restaurants & Food Service",
+  "city": "Mumbai",
+  "country": "India",
+  "size": "medium",
+  "description": "FreshHub Restau is a restaurant group serving fresh food and sourcing frozen and dairy ingredients in Mumbai. It does not yet offer cold chain transport. It currently provides dine-in.",
+  "has": [
+   "dine-in"
+  ],
+  "lacks": [
+   "cold chain transport"
+  ]
+ },
+ {
+  "id": "RES-023",
+  "name": "GrillPlus Restau",
+  "website": "https://www.grillplusrestau.example.com",
+  "industry": "Restaurants & Food Service",
+  "city": "Chennai",
+  "country": "India",
+  "size": "medium",
+  "description": "GrillPlus Restau is a restaurant group serving fresh food and sourcing frozen and dairy ingredients in Chennai. It does not yet offer cold chain transport. It does not yet offer customer support. It currently provides dine-in.",
+  "has": [
+   "dine-in"
+  ],
+  "lacks": [
+   "cold chain transport",
+   "customer support"
+  ]
+ },
+ {
+  "id": "RES-024",
+  "name": "FeastGroup Restau",
+  "website": "https://www.feastgrouprestau.example.com",
+  "industry": "Restaurants & Food Service",
+  "city": "Delhi",
+  "country": "India",
+  "size": "large",
+  "description": "FeastGroup Restau is a restaurant group serving fresh food and sourcing frozen and dairy ingredients in Delhi. It currently provides dine-in.",
+  "has": [
+   "dine-in"
+  ],
+  "lacks": [
+   "cold chain transport",
+   "online ordering"
+  ]
+ },
+ {
+  "id": "MAN-025",
+  "name": "ForgePoint Manufa",
+  "website": "https://www.forgepointmanufa.example.com",
+  "industry": "Manufacturing",
+  "city": "Delhi",
+  "country": "India",
+  "size": "medium",
+  "description": "ForgePoint Manufa is a manufacturer shipping industrial goods to dealers across the country in Delhi. It does not yet offer freight partner. It currently provides factory production.",
+  "has": [
+   "factory production"
+  ],
+  "lacks": [
+   "freight partner"
+  ]
+ },
+ {
+  "id": "MAN-026",
+  "name": "ForgeHub Manufa",
+  "website": "https://www.forgehubmanufa.example.com",
+  "industry": "Manufacturing",
+  "city": "Mumbai",
+  "country": "India",
+  "size": "large",
+  "description": "ForgeHub Manufa is a manufacturer shipping industrial goods to dealers across the country in Mumbai. It does not yet offer freight partner. It does not yet offer warehousing. It does not yet offer real-time tracking. It currently provides factory production.",
+  "has": [
+   "factory production"
+  ],
+  "lacks": [
+   "freight partner",
+   "warehousing",
+   "real-time tracking"
+  ]
+ },
+ {
+  "id": "MAN-027",
+  "name": "AlloyWorks Manufa",
+  "website": "https://www.alloyworksmanufa.example.com",
+  "industry": "Manufacturing",
+  "city": "Mumbai",
+  "country": "India",
+  "size": "small",
+  "description": "AlloyWorks Manufa is a manufacturer shipping industrial goods to dealers across the country in Mumbai. It does not yet offer warehousing. It does not yet offer freight partner. It currently provides factory production.",
+  "has": [
+   "factory production"
+  ],
+  "lacks": [
+   "warehousing",
+   "freight partner"
+  ]
+ },
+ {
+  "id": "MAN-028",
+  "name": "AlloyGroup Manufa",
+  "website": "https://www.alloygroupmanufa.example.com",
+  "industry": "Manufacturing",
+  "city": "Bengaluru",
+  "country": "India",
+  "size": "medium",
+  "description": "AlloyGroup Manufa is a manufacturer shipping industrial goods to dealers across the country in Bengaluru. It does not yet offer warehousing. It currently provides factory production.",
+  "has": [
+   "factory production"
+  ],
+  "lacks": [
+   "warehousing"
+  ]
+ },
+ {
+  "id": "MAN-029",
+  "name": "AlloyHub Manufa",
+  "website": "https://www.alloyhubmanufa.example.com",
+  "industry": "Manufacturing",
+  "city": "Chennai",
+  "country": "India",
+  "size": "medium",
+  "description": "AlloyHub Manufa is a manufacturer shipping industrial goods to dealers across the country in Chennai. It currently provides factory production.",
+  "has": [
+   "factory production"
+  ],
+  "lacks": [
+   "freight partner",
+   "warehousing"
+  ]
+ },
+ {
+  "id": "SCH-030",
+  "name": "GyanGroup School",
+  "website": "https://www.gyangroupschool.example.com",
+  "industry": "Schools & Education",
+  "city": "Austin",
+  "country": "USA",
+  "size": "small",
+  "description": "GyanGroup School is a private school with several hundred students and a busy admissions office in Austin. It does not yet offer school dental checkups. It does not yet offer ai chatbot. It currently provides classroom teaching.",
+  "has": [
+   "classroom teaching"
+  ],
+  "lacks": [
+   "school dental checkups",
+   "ai chatbot"
+  ]
+ },
+ {
+  "id": "SCH-031",
+  "name": "ScholarGroup School",
+  "website": "https://www.scholargroupschool.example.com",
+  "industry": "Schools & Education",
+  "city": "Chennai",
+  "country": "India",
+  "size": "large",
+  "description": "ScholarGroup School is a private school with several hundred students and a busy admissions office in Chennai. It does not yet offer school dental checkups. It does not yet offer ai chatbot. It does not yet offer helpdesk software. It currently provides classroom teaching.",
+  "has": [
+   "classroom teaching"
+  ],
+  "lacks": [
+   "school dental checkups",
+   "ai chatbot",
+   "helpdesk software"
+  ]
+ },
+ {
+  "id": "SCH-032",
+  "name": "BrightCo School",
+  "website": "https://www.brightcoschool.example.com",
+  "industry": "Schools & Education",
+  "city": "Chennai",
+  "country": "India",
+  "size": "large",
+  "description": "BrightCo School is a private school with several hundred students and a busy admissions office in Chennai. It does not yet offer school dental checkups. It does not yet offer helpdesk software. It does not yet offer ai chatbot. It currently provides classroom teaching.",
+  "has": [
+   "classroom teaching"
+  ],
+  "lacks": [
+   "school dental checkups",
+   "helpdesk software",
+   "ai chatbot"
+  ]
+ },
+ {
+  "id": "SCH-033",
+  "name": "NalandaHub School",
+  "website": "https://www.nalandahubschool.example.com",
+  "industry": "Schools & Education",
+  "city": "Hubballi",
+  "country": "India",
+  "size": "small",
+  "description": "NalandaHub School is a private school with several hundred students and a busy admissions office in Hubballi. It does not yet offer helpdesk software. It currently provides classroom teaching.",
+  "has": [
+   "classroom teaching"
+  ],
+  "lacks": [
+   "helpdesk software"
+  ]
+ },
+ {
+  "id": "SCH-034",
+  "name": "BrightPlus School",
+  "website": "https://www.brightplusschool.example.com",
+  "industry": "Schools & Education",
+  "city": "Chennai",
+  "country": "India",
+  "size": "medium",
+  "description": "BrightPlus School is a private school with several hundred students and a busy admissions office in Chennai. It currently provides classroom teaching.",
+  "has": [
+   "classroom teaching"
+  ],
+  "lacks": [
+   "school dental checkups"
+  ]
+ },
+ {
+  "id": "COR-035",
+  "name": "ZenithPlus Corpor",
+  "website": "https://www.zenithpluscorpor.example.com",
+  "industry": "Corporate Offices",
+  "city": "Bengaluru",
+  "country": "India",
+  "size": "small",
+  "description": "ZenithPlus Corpor is a services company with a large office workforce in Bengaluru. It does not yet offer helpdesk software. It does not yet offer corporate dental camps. It currently provides it services.",
+  "has": [
+   "it services"
+  ],
+  "lacks": [
+   "helpdesk software",
+   "corporate dental camps"
+  ]
+ },
+ {
+  "id": "COR-036",
+  "name": "VertexHub Corpor",
+  "website": "https://www.vertexhubcorpor.example.com",
+  "industry": "Corporate Offices",
+  "city": "Hubballi",
+  "country": "India",
+  "size": "large",
+  "description": "VertexHub Corpor is a services company with a large office workforce in Hubballi. It does not yet offer employee wellness. It currently provides it services.",
+  "has": [
+   "it services"
+  ],
+  "lacks": [
+   "employee wellness"
+  ]
+ },
+ {
+  "id": "COR-037",
+  "name": "VertexCo Corpor",
+  "website": "https://www.vertexcocorpor.example.com",
+  "industry": "Corporate Offices",
+  "city": "Chennai",
+  "country": "India",
+  "size": "small",
+  "description": "VertexCo Corpor is a services company with a large office workforce in Chennai. It does not yet offer helpdesk software. It does not yet offer corporate dental camps. It currently provides it services.",
+  "has": [
+   "it services"
+  ],
+  "lacks": [
+   "helpdesk software",
+   "corporate dental camps"
+  ]
+ },
+ {
+  "id": "COR-038",
+  "name": "ZenithGroup Corpor",
+  "website": "https://www.zenithgroupcorpor.example.com",
+  "industry": "Corporate Offices",
+  "city": "Pune",
+  "country": "India",
+  "size": "small",
+  "description": "ZenithGroup Corpor is a services company with a large office workforce in Pune. It does not yet offer helpdesk software. It currently provides it services.",
+  "has": [
+   "it services"
+  ],
+  "lacks": [
+   "helpdesk software"
+  ]
+ },
+ {
+  "id": "COR-039",
+  "name": "SummitPlus Corpor",
+  "website": "https://www.summitpluscorpor.example.com",
+  "industry": "Corporate Offices",
+  "city": "Austin",
+  "country": "USA",
+  "size": "large",
+  "description": "SummitPlus Corpor is a services company with a large office workforce in Austin. It currently provides it services.",
+  "has": [
+   "it services"
+  ],
+  "lacks": [
+   "helpdesk software"
+  ]
+ },
+ {
+  "id": "DIA-040",
+  "name": "MediCo Diagno",
+  "website": "https://www.medicodiagno.example.com",
+  "industry": "Diagnostic Labs & Pharmacies",
+  "city": "Chennai",
+  "country": "India",
+  "size": "large",
+  "description": "MediCo Diagno is a diagnostics lab and pharmacy chain handling medicines and samples in Chennai. It does not yet offer cold chain transport. It currently provides blood tests.",
+  "has": [
+   "blood tests"
+  ],
+  "lacks": [
+   "cold chain transport"
+  ]
+ },
+ {
+  "id": "DIA-041",
+  "name": "LabPoint Diagno",
+  "website": "https://www.labpointdiagno.example.com",
+  "industry": "Diagnostic Labs & Pharmacies",
+  "city": "Bengaluru",
+  "country": "India",
+  "size": "small",
+  "description": "LabPoint Diagno is a diagnostics lab and pharmacy chain handling medicines and samples in Bengaluru. It does not yet offer customer portal. It does not yet offer cold chain transport. It currently provides blood tests.",
+  "has": [
+   "blood tests"
+  ],
+  "lacks": [
+   "customer portal",
+   "cold chain transport"
+  ]
+ },
+ {
+  "id": "DIA-042",
+  "name": "LabGroup Diagno",
+  "website": "https://www.labgroupdiagno.example.com",
+  "industry": "Diagnostic Labs & Pharmacies",
+  "city": "Delhi",
+  "country": "India",
+  "size": "small",
+  "description": "LabGroup Diagno is a diagnostics lab and pharmacy chain handling medicines and samples in Delhi. It does not yet offer online booking. It does not yet offer customer portal. It does not yet offer cold chain transport. It currently provides blood tests.",
+  "has": [
+   "blood tests"
+  ],
+  "lacks": [
+   "online booking",
+   "customer portal",
+   "cold chain transport"
+  ]
+ },
+ {
+  "id": "DIA-043",
+  "name": "PathPlus Diagno",
+  "website": "https://www.pathplusdiagno.example.com",
+  "industry": "Diagnostic Labs & Pharmacies",
+  "city": "Belagavi",
+  "country": "India",
+  "size": "large",
+  "description": "PathPlus Diagno is a diagnostics lab and pharmacy chain handling medicines and samples in Belagavi. It does not yet offer customer portal. It does not yet offer online booking. It currently provides blood tests.",
+  "has": [
+   "blood tests"
+  ],
+  "lacks": [
+   "customer portal",
+   "online booking"
+  ]
+ },
+ {
+  "id": "DIA-044",
+  "name": "CurePoint Diagno",
+  "website": "https://www.curepointdiagno.example.com",
+  "industry": "Diagnostic Labs & Pharmacies",
+  "city": "Austin",
+  "country": "USA",
+  "size": "small",
+  "description": "CurePoint Diagno is a diagnostics lab and pharmacy chain handling medicines and samples in Austin. It currently provides blood tests.",
+  "has": [
+   "blood tests"
+  ],
+  "lacks": [
+   "customer portal",
+   "online booking",
+   "cold chain transport"
+  ]
+ }
+]

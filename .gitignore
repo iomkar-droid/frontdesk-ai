@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+.env
+secrets/*
+!secrets/.gitkeep
+data/*
+!data/.gitkeep
+backups/
+
+# Private/local operator notes (keep out of the public repository)
+UPDATES.md
+TESTING.md
+FEATURE_CHECKLIST.md
+.DS_Store

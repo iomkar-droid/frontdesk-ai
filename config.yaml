@@ -1,0 +1,34 @@
+# Non-secret behaviour settings. Secrets and URLs live in .env (see .env.example).
+embedder:
+  provider: auto            # auto = sentence-transformers if installed, else built-in hash embedder
+  st_model: BAAI/bge-small-en-v1.5
+llm:
+  provider: auto            # auto = Ollama if running with the model pulled, else offline extractive fallback
+  ollama_url: http://localhost:11434
+  ollama_model: llama3.2
+rag:
+  chunk_words: 300
+  overlap_words: 40
+  top_k: 5
+  min_score: 0.12           # hash embedder
+  st_min_score: 0.45        # sentence-transformers
+  min_coverage: 0.50
+handoff:
+  numbers: ["+910000000001", "+910000000002", "+910000000003"]
+  timeout_seconds: 0        # simulated; use ~20 with real calls
+  pickup_probability: 0.5
+lead_finder:
+  source: sample            # sample | web
+  country: India
+  max_leads: 15
+  web: {max_pages: 10, delay_seconds: 2.0, user_agent: "FrontDeskBot/0.3"}
+backup:
+  enabled: true           # daily backup while the app runs
+  every_hours: 24
+  keep: 14
+  dir: backups
+  drill: true             # weekly: restore the newest backup into a scratch database and check it
+  drill_every_days: 7
+email:
+  mode: preview             # preview (store only) | smtp
+  default_to: owner@example.com
